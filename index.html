@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rezume — Personal Resume Template</title>
+
+
+ <meta name="description"
+        content="Professional resume and portfolio template showcasing your skills, work experience, and projects.">
+    <meta name="author" content="Charles Anderson">
+
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Rezume - Personal Resume Template">
+    <meta property="og:description"
+        content="Professional resume and portfolio template showcasing your skills, work experience, and projects.">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@200;300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+
+    <nav class="site-navbar" id="navbar">
+        <div class="nav-inner">
+            <button class="hamburger" id="menuToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a href="#section-home">Home</a>
+                <a href="#section-portfolio">Portfolio</a>
+                <a href="#section-resume">Resume</a>
+                <a href="#section-about">About</a>
+                <a href="#section-contact">Contact</a>
+            </div>
+            <div class="nav-right">
+                <div class="theme-design-logo">
+                    <svg class="icon-svg" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                    </svg>
+                    <span style="color: var(--border); width: 1px; height: 16px; background: currentColor;"></span>
+                    <svg class="icon-svg" viewBox="0 0 24 24">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content">
+
+        <section class="site-hero" id="section-home" style="background-image: url('elcan.jpeg');">
+            <div class="container">
+                <div class="text-center">
+                    <h1 class="site-heading">Hello, I'm <strong>Elcan </strong></h1>
+                    <p class="hero-subtitle">and this is My Rezume</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="site-section bg-light" id="section-clients">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <h2>Trusted By <strong>Leading Brands</strong></h2>
+                </div>
+                <div class="row align-items-center justify-content-center">
+                    <div class="col-lg-2 text-center mb-4">
+                        <div class="client-logo"><span class="client-name">Google</span></div>
+                    </div>
+                    <div class="col-lg-2 text-center mb-4">
+                        <div class="client-logo"><span class="client-name">Microsoft</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 text-center mb-4">
+                        <div class="client-logo"><span class="client-name">Apple</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 text-center mb-4">
+                        <div class="client-logo"><span class="client-name">Amazon</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 text-center mb-4">
+                        <div class="client-logo"><span class="client-name">Netflix</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 text-center mb-4">
+                        <div class="client-logo"><span class="client-name">Spotify</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="site-section" id="section-portfolio">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <h2>Featured <strong>Portfolio</strong></h2>
+                </div>
+                <div class="filters">
+                    <ul>
+                        <li class="active" data-filter="all">All</li>
+                        <li data-filter="packaging">Packaging</li>
+                        <li data-filter="mockup">Mockup</li>
+                        <li data-filter="typography">Typography</li>
+                        <li data-filter="photography">Photography</li>
+                    </ul>
+                </div>
+                <div class="row" id="portfolioGrid">
+                    <div class="col-sm-4 single-portfolio" data-category="mockup">
+                        <div class="portfolio-wrap">
+                            <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=600&q=80"
+                                alt="Square Box Mockup">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <h4>Square Box Mockup</h4>
+                                    <span class="cat">Mockup</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-4 single-portfolio" data-category="mockup">
+                        <div class="portfolio-wrap">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=80"
+                                alt="Product Box Package Mockup">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <h4>Product Box Package</h4>
+                                    <span class="cat">Mockup</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-4 single-portfolio" data-category="packaging">
+                        <div class="portfolio-wrap">
+                            <img src="https://images.unsplash.com/photo-1636955816868-fcb4e33a520e?w=600&q=80"
+                                alt="Creative Package Design">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <h4>Creative Package Design</h4>
+                                    <span class="cat">Packaging</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-4 single-portfolio" data-category="packaging">
+                        <div class="portfolio-wrap">
+                            <img src="https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=600&q=80"
+                                alt="Packaging Brand">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <h4>Packaging Brand</h4>
+                                    <span class="cat">Packaging</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-4 single-portfolio" data-category="typography">
+                        <div class="portfolio-wrap">
+                            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=80"
+                                alt="Isometric 3D Extrusion">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <h4>Isometric 3D Extrusion</h4>
+                                    <span class="cat">Typography</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-4 single-portfolio" data-category="photography">
+                        <div class="portfolio-wrap">
+                            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600&q=80"
+                                alt="White Space Photography">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <h4>White Space Photography</h4>
+                                    <span class="cat">Photography</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="site-section bg-light" id="section-case-studies">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <h2>Featured <strong>Case Studies</strong></h2>
+                </div>
+                <div class="row">
+                    <div class="col-lg-4 mb-4">
+                        <div class="case-study-item">
+                            <div class="case-study-image">
+                                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80"
+                                    alt="E-commerce Redesign">
+                            </div>
+                            <div class="case-study-content">
+                                <span class="case-study-category">UX Design</span>
+                                <h3>E-commerce Platform Redesign</h3>
+                                <p>Complete overhaul of checkout flow resulting in improved conversion rates and reduced
+                                    cart abandonment.</p>
+                                <div class="case-study-metrics">
+                                    <div class="metric">
+                                        <span class="metric-value">45%</span>
+                                        <span class="metric-label">Conversion Increase</span>
+                                    </div>
+                                    <div class="metric">
+                                        <span class="metric-value">30%</span>
+                                        <span class="metric-label">Less Abandonment</span>
+                                    </div>
+                                </div>
+                                <a href="#" class="btn btn-outline-primary btn-sm mt-3">View Case Study</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-4">
+                        <div class="case-study-item">
+                            <div class="case-study-image">
+                                <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80"
+                                    alt="Mobile App Design">
+                            </div>
+                            <div class="case-study-content">
+                                <span class="case-study-category">Mobile Design</span>
+                                <h3>Fitness App User Experience</h3>
+                                <p>Designed intuitive workout tracking app with gamification elements to boost user
+                                    engagement and retention.</p>
+                                <div class="case-study-metrics">
+                                    <div class="metric">
+                                        <span class="metric-value">500K+</span>
+                                        <span class="metric-label">Downloads</span>
+                                    </div>
+                                    <div class="metric">
+                                        <span class="metric-value">4.8</span>
+                                        <span class="metric-label">App Store Rating</span>
+                                    </div>
+                                </div>
+                                <a href="#" class="btn btn-outline-primary btn-sm mt-3">View Case Study</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-4">
+                        <div class="case-study-item">
+                            <div class="case-study-image">
+                                <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=80"
+                                    alt="Brand Identity">
+                            </div>
+                            <div class="case-study-content">
+                                <span class="case-study-category">Branding</span>
+                                <h3>Tech Startup Brand Identity</h3>
+                                <p>Created comprehensive brand identity including logo, color system, and design
+                                    guidelines for Series A startup.</p>
+                                <div class="case-study-metrics">
+                                    <div class="metric">
+                                        <span class="metric-value">$12M</span>
+                                        <span class="metric-label">Funding Raised</span>
+                                    </div>
+                                    <div class="metric">
+                                        <span class="metric-value">3x</span>
+                                        <span class="metric-label">Brand Recognition</span>
+                                    </div>
+                                </div>
+                                <a href="#" class="btn btn-outline-primary btn-sm mt-3">View Case Study</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="site-section" id="section-resume">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <h2>My <strong>Resume</strong></h2>
+                </div>
+                <div class="row">
+                    <div class="col-md-6">
+                        <h2 class="resume-col-title">Education</h2>
+                        <div class="resume-item">
+                            <span class="date">📅 Sept 2011 — June 2013</span>
+                            <h3>Master in Information Technology</h3>
+                            <p>Specialized in full-stack development and cloud architecture. Graduated with distinction.
+                            </p>
+                            <span class="school">New York University</span>
+                        </div>
+                        <div class="resume-item">
+                            <span class="date">📅 Sept 2007 — June 2011</span>
+                            <h3>Bachelor in Computer Science</h3>
+                            <p>Foundation in algorithms, data structures, and software engineering practices.</p>
+                            <span class="school">Stanford University</span>
+                        </div>
+                        <div class="resume-item">
+                            <span class="date">📅 Sept 2005 — June 2007</span>
+                            <h3>Associate in Visual Design</h3>
+                            <p>Developed strong skills in typography, color theory, and layout composition.</p>
+                            <span class="school">Rhode Island School of Design</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <h2 class="resume-col-title">Experience</h2>
+                        <div class="resume-item">
+                            <span class="date">📅 Jan 2021 — Present</span>
+                            <h3>Lead Product Designer</h3>
+                            <p>Leading design system architecture and mentoring a team of 8 designers across multiple
+                                products.</p>
+                            <span class="school">GitHub</span>
+                        </div>
+                        <div class="resume-item">
+                            <span class="date">📅 Mar 2018 — Dec 2020</span>
+                            <h3>Senior UI/UX Designer</h3>
+                            <p>Redesigned core product interfaces increasing user engagement by 35%.</p>
+                            <span class="school">Facebook</span>
+                        </div>
+                        <div class="resume-item">
+                            <span class="date">📅 Aug 2015 — Feb 2018</span>
+                            <h3>Product Designer</h3>
+                            <p>Crafted intuitive e-commerce experiences serving millions of daily active users.</p>
+                            <span class="school">Shopify</span>
+                        </div>
+                        <div class="resume-item">
+                            <span class="date">📅 Jan 2013 — Jul 2015</span>
+                            <h3>Junior Designer</h3>
+                            <p>Built responsive web applications and contributed to the Design Language System.</p>
+                            <span class="school">Twitter</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="site-section bg-light" id="section-certifications">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <h2>Certifications & <strong>Awards</strong></h2>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="certification-item">
+                            <div class="certification-icon">🏅</div>
+                            <div class="certification-content">
+                                <span class="certification-year">2025</span>
+                                <h3>Google UX Design Professional</h3>
+                                <p class="certification-issuer">Google</p>
+                                <p>Comprehensive UX design certification covering user research, wireframing,
+                                    prototyping, and usability testing.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="certification-item">
+                            <div class="certification-icon">🏆</div>
+                            <div class="certification-content">
+                                <span class="certification-year">2024</span>
+                                <h3>Awwwards Site of the Day</h3>
+                                <p class="certification-issuer">Awwwards</p>
+                                <p>Recognized for exceptional web design, creativity, and user experience on the
+                                    TechFlow project.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="certification-item">
+                            <div class="certification-icon">🏅</div>
+                            <div class="certification-content">
+                                <span class="certification-year">2023</span>
+                                <h3>AWS Solutions Architect</h3>
+                                <p class="certification-issuer">Amazon Web Services</p>
+                                <p>Professional certification for designing distributed systems and deploying scalable
+                                    applications on AWS.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="certification-item">
+                            <div class="certification-icon">🏆</div>
+                            <div class="certification-content">
+                                <span class="certification-year">2022</span>
+                                <h3>CSS Design Awards — Best UI</h3>
+                                <p class="certification-issuer">CSS Design Awards</p>
+                                <p>Winner of Best UI Design for innovative interface design on the Bloom Finance
+                                    dashboard project.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="certification-item">
+                            <div class="certification-icon">🎖️</div>
+                            <div class="certification-content">
+                                <span class="certification-year">2021</span>
+                                <h3>Meta Front-End Developer</h3>
+                                <p class="certification-issuer">Meta</p>
+                                <p>Professional certification in modern front-end development including React,
+                                    responsive design, and accessibility.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="certification-item">
+                            <div class="certification-icon">🏆</div>
+                            <div class="certification-content">
+                                <span class="certification-year">2020</span>
+                                <h3>Red Dot Design Award</h3>
+                                <p class="certification-issuer">Red Dot</p>
+                                <p>International recognition for outstanding product design and visual communication
+                                    excellence.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="site-section" id="section-about">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-7 mb-5">
+                        <div class="about-img">
+                            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80"
+                                alt="About me">
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="section-heading">
+                            <h2>About <strong>Me</strong></h2>
+                        </div>
+                        <p class="lead">I'm a product designer with 10+ years of experience crafting digital experiences
+                            that connect brands with their audiences.</p>
+                        <p class="mb-5">Passionate about design systems, accessibility, and creating interfaces that
+                            feel intuitive from the very first interaction. I believe great design is invisible.</p>
+                        <p>
+                            <a href="#section-contact" class="btn btn-primary">Hire Me</a>
+                            <a href="#" class="btn btn-secondary" style="margin-left: 8px;">Download CV</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="site-section bg-light">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <h2>Client <strong>Testimonials</strong></h2>
+                </div>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="testimonial-card">
+                            <div class="testimonial-avatar">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&q=80"
+                                    alt="Ethan McCown">
+                            </div>
+                            <div class="testimonial-text">
+                                <p>"Charles delivered an exceptional redesign of our platform. His attention to detail
+                                    and understanding of user behavior resulted in a 40% increase in engagement. Highly
+                                    recommended!"</p>
+                                <cite>— Ethan McCown, CEO <a href="#">XYZ Inc.</a></cite>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="testimonial-card">
+                            <div class="testimonial-avatar">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&q=80"
+                                    alt="Craig Gowen">
+                            </div>
+                            <div class="testimonial-text">
+                                <p>"Working with Charles was a game-changer for our startup. He created a brand identity
+                                    that perfectly captured our vision and helped us secure our Series A funding."</p>
+                                <cite>— Craig Gowen, CEO <a href="#">TechFlow</a></cite>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="testimonial-card">
+                            <div class="testimonial-avatar">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&q=80"
+                                    alt="Sarah Chen">
+                            </div>
+                            <div class="testimonial-text">
+                                <p>"His design system approach saved us countless hours of development time. The
+                                    component library he created is still the foundation of everything we build."</p>
+                                <cite>— Sarah Chen, CTO <a href="#">Bloom Finance</a></cite>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="testimonial-card">
+                            <div class="testimonial-avatar">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&q=80"
+                                    alt="James Park">
+                            </div>
+                            <div class="testimonial-text">
+                                <p>"Charles combines creative vision with technical expertise like no one else I've
+                                    worked with. Our mobile app went from zero to 500K downloads within the first year."
+                                </p>
+                                <cite>— James Park, Founder <a href="#">FitTrack</a></cite>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="site-section" id="section-services">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <h2>My <strong>Services</strong></h2>
+                </div>
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <svg class="icon-svg icon-svg-lg" viewBox="0 0 24 24">
+                                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                                    <line x1="8" y1="21" x2="16" y2="21" />
+                                    <line x1="12" y1="17" x2="12" y2="21" />
+                                </svg>
+                            </div>
+                            <h3>Web Design</h3>
+                            <p>Creating stunning, responsive websites that deliver seamless user experiences across all
+                                devices and platforms.</p>
+                            <a href="#" class="site-link">Learn More →</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <svg class="icon-svg icon-svg-lg" viewBox="0 0 24 24">
+                                    <circle cx="11" cy="11" r="8" />
+                                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                                </svg>
+                            </div>
+                            <h3>Search Engine Optimization</h3>
+                            <p>Boosting your online visibility with proven SEO strategies that drive organic traffic and
+                                improve search rankings.</p>
+                            <a href="#" class="site-link">Learn More →</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <svg class="icon-svg icon-svg-lg" viewBox="0 0 24 24">
+                                    <polygon points="23 7 16 12 23 17 23 7" />
+                                    <rect x="1" y="5" width="15" height="14" rx="2" ry="2" />
+                                </svg>
+                            </div>
+                            <h3>Video Editing</h3>
+                            <p>Professional video editing and motion graphics that tell compelling stories and captivate
+                                your audience.</p>
+                            <a href="#" class="site-link">Learn More →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="site-section bg-light" id="section-blog">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <h2>Blog on <strong>Medium</strong></h2>
+                </div>
+                <div class="row">
+                    <div class="col-lg-4 col-sm-6">
+                        <div class="blog-entry">
+                            <div class="blog-entry-img">
+                                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&q=80"
+                                    alt="Design Systems">
+                            </div>
+                            <div class="blog-entry-text">
+                                <h3><a href="#">Building Scalable Design Systems from Scratch</a></h3>
+                                <p>A practical guide to creating design systems that grow with your product and team.
+                                </p>
+                                <div class="meta">
+                                    <span>📅 Mar 15, 2026</span>
+                                    <span>💬 12 Comments</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6">
+                        <div class="blog-entry">
+                            <div class="blog-entry-img">
+                                <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=600&q=80"
+                                    alt="UX Research">
+                            </div>
+                            <div class="blog-entry-text">
+                                <h3><a href="#">The Art of User Research in Modern Product Design</a></h3>
+                                <p>How qualitative and quantitative research methods shape better digital products.</p>
+                                <div class="meta">
+                                    <span>📅 Feb 22, 2026</span>
+                                    <span>💬 8 Comments</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6">
+                        <div class="blog-entry">
+                            <div class="blog-entry-img">
+                                <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600&q=80"
+                                    alt="CSS Animations">
+                            </div>
+                            <div class="blog-entry-text">
+                                <h3><a href="#">Micro-Animations That Delight: A CSS Deep Dive</a></h3>
+                                <p>Exploring subtle animations that enhance user experience without overwhelming the
+                                    interface.</p>
+                                <div class="meta">
+                                    <span>📅 Jan 10, 2026</span>
+                                    <span>💬 15 Comments</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="site-section" id="section-contact">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <h2>Get <strong>In Touch</strong></h2>
+                </div>
+                <div class="row">
+                    <div class="col-md-7 mb-5">
+                        <div class="contact-form">
+                            <h3>Send a Message</h3>
+                            <form action="" id="contactForm">
+                                <div class="form-group">
+                                    <input type="text" class="form-control" placeholder="Your Name" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" class="form-control" placeholder="Your Email" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="tel" class="form-control" placeholder="Your Phone">
+                                </div>
+                                <div class="form-group mb-4">
+                                    <textarea class="form-control" rows="6" placeholder="Write a Message"
+                                        required></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <button type="submit" class="btn btn-primary">Send Message</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="col-md-5">
+                        <div class="contact-details" style="padding-left: 20px;">
+                            <h3>My Contact Details</h3>
+                            <ul>
+                                <li>
+                                    <span class="label">Email</span>
+                                    elcanjabrayil@gmail.com
+                                </li>
+                                <li>
+                                    <span class="label">Phone</span>
+                                    0555825220
+                                </li>
+                                <li>
+                                    <span class="label">Location</span>
+                                    Sabuncu,Zabrat
+                                </li>
+                                <li>
+                                    <span class="label">Address</span>
+                                    4th Floor, 8 Lower Market Street<br>
+                                   Heyet evi
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="footer-copy">
+                Copyright &copy; 2026 All rights reserved | Made with ❤️ by <a href="https://colorlib.com"
+                    target="_blank" rel="noopener">Colorlib</a>
+            </p>
+            <div class="social-links">
+                <a href="#" class="social-item" aria-label="Facebook">f</a>
+                <a href="#" class="social-item" aria-label="Twitter">𝕏</a>
+                <a href="#" class="social-item" aria-label="Instagram">📷</a>
+                <a href="#" class="social-item" aria-label="LinkedIn">in</a>
+                <a href="#" class="social-item" aria-label="GitHub">⌂</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('menuToggle').addEventListener('click', function () {
+            document.getElementById('navLinks').classList.toggle('active');
+        });
+
+        document.querySelectorAll('.nav-links a').forEach(function (link) {
+            link.addEventListener('click', function () {
+                document.getElementById('navLinks').classList.remove('active');
+            });
+        });
+
+
+
+
+
+        document.querySelectorAll('.filters li').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                document.querySelectorAll('.filters li').forEach(function (b) { b.classList.remove('active'); });
+                this.classList.add('active');
+                var filter = this.getAttribute('data-filter');
+                document.querySelectorAll('.single-portfolio').forEach(function (item) {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.style.display = '';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        (function () {
+            var sections = document.querySelectorAll('section[id]');
+            window.addEventListener('scroll', function () {
+                var scrollY = window.pageYOffset;
+                sections.forEach(function (sec) {
+                    var top = sec.offsetTop - 100;
+                    var height = sec.offsetHeight;
+                    var id = sec.getAttribute('id');
+                    var link = document.querySelector('.nav-links a[href="#' + id + '"]');
+                    if (link) {
+                        if (scrollY >= top && scrollY < top + height) {
+                            link.classList.add('active');
+                        } else {
+                            link.classList.remove('active');
+                        }
+                    }
+                });
+            });
+        })();
+    </script>
+
+</body>
+
+</html>
